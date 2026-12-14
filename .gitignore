@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+data/
+tmp/
+*.log
+PUBLIC_VALIDATION_REPORT.json
+
+
+# --- ajouts avant publication ---
+.env
+*.bak
+lot-*.json
+PREFLIGHT_REPORT.json
+PUBLIC_VALIDATION_REPORT.json
+# wheels hors ligne : à garder en local et dans l'archive de remise, pas sur GitHub
+vendor/wheels/
