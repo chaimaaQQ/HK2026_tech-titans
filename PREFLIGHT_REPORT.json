@@ -1,0 +1,45 @@
+{
+  "format": "HK2026-PREFLIGHT/1.0",
+  "generated_at": "2026-12-14T19:56:38.627412+00:00",
+  "stage": "final",
+  "submission": "HK2026_punish",
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "validateur_public_structure",
+      "status": "PASS",
+      "detail": "Résultat public: PASS"
+    },
+    {
+      "check": "fichiers_secrets",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "liens_hors_rendu",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "chemins_personnels",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "fichiers_superieurs_100_mio",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "marqueurs_inacheves",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "preuves_cochees",
+      "status": "PASS",
+      "detail": "0 point(s) à vérifier non coché(s)"
+    }
+  ],
+  "notice": "Le préflight public ne remplace pas les scénarios privés du jury."
+}
